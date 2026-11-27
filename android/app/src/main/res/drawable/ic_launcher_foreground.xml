@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- استبدل هذا الملف بصورة 512x512 PNG باسم ic_launcher_foreground.png عند التجهيز للنشر -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M54,24 L60,40 L78,34 L68,52 L80,68 L60,64 L54,82 L48,64 L28,68 L40,52 L30,34 L48,40 Z" />
+    <path
+        android:fillColor="#F5DC9A"
+        android:pathData="M54,44m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+</vector>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تحديات بدر</string>
+    <string name="app_subtitle">BADER CHALLENGES</string>
+
+    <!-- Login & Server -->
+    <string name="login_title">لوحة تحكم تحديات بدر</string>
+    <string name="login_subtitle">أدخل كلمة مرور الإدارة للدخول والتحكم المباشر بالبث والعجلة</string>
+    <string name="login_password_label">كلمة المرور</string>
+    <string name="login_password_hint">اكتب كلمة مرور المشرف…</string>
+    <string name="login_button">دخول</string>
+    <string name="login_checking">جاري التحقق من الجلسة…</string>
+    <string name="server_settings_toggle">إعدادات الخادم</string>
+    <string name="server_url_label">رابط الخادم</string>
+    <string name="server_url_hint">https://YOUR-BADER-SITE.onrender.com</string>
+    <string name="server_waking">جاري تشغيل الخادم…</string>
+    <string name="server_connecting">جاري الاتصال بالخادم…</string>
+    <string name="server_reconnecting">جاري إعادة الاتصال…</string>
+    <string name="server_connected">متصل</string>
+    <string name="server_disconnected">غير متصل</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="save">حفظ</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_players">المشاركون</string>
+    <string name="nav_games">الألعاب</string>
+    <string name="nav_broadcast">البث</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Home / Wheel -->
+    <string name="spin_the_wheel">SPIN THE WHEEL</string>
+    <string name="spinning_now">العجلة تدور…</string>
+    <string name="respin">إعادة تدوير</string>
+    <string name="new_round">جولة جديدة</string>
+    <string name="speed_slow">بطيء</string>
+    <string name="speed_normal">عادي</string>
+    <string name="speed_fast">سريع</string>
+    <string name="stat_round">الجولة</string>
+    <string name="stat_players">المشاركون</string>
+    <string name="stat_played">لعبوا</string>
+    <string name="stat_questions">الأسئلة</string>
+    <string name="last_pick">آخر اختيار</string>
+    <string name="vip_members_title">أعضاء VIP</string>
+    <string name="open_live_center">مركز البث</string>
+    <string name="open_questions_bank">بنك الأسئلة</string>
+    <string name="open_leaderboard_music">المتصدرون والأغاني</string>
+    <string name="open_broadcast_mode">شاشة البث</string>
+    <string name="wheel_empty">أضف مشاركين من البث أو يدويًا لتدوير العجلة</string>
+
+    <!-- Stage Overlay -->
+    <string name="winner_announced">🎉 تم اختيار اللاعب!</string>
+    <string name="pick_category">اختر نوع التحدي</string>
+    <string name="back">رجوع</string>
+    <string name="turn_on">الدور على</string>
+    <string name="btn_answered">تمّت الإجابة</string>
+    <string name="btn_new_question">سؤال جديد</string>
+    <string name="btn_refuse">رفض الإجابة</string>
+    <string name="btn_bonus">تحدي إضافي</string>
+    <string name="btn_next_player">اللاعب التالي</string>
+    <string name="btn_new_penalty">عقوبة أخرى</string>
+    <string name="btn_exclude_from_wheel">استبعاد من العجلة</string>
+    <string name="btn_back_to_wheel">العودة للعجلة</string>
+    <string name="penalty_label">⚖️ العقوبة</string>
+    <string name="result_answered">أحسنت! تم التحدي</string>
+    <string name="result_skipped">رفض الإجابة!</string>
+    <string name="round_progress">تقدّم الجولة</string>
+
+    <!-- Participants -->
+    <string name="participants_title">المشاركون</string>
+    <string name="add_manual">إضافة يدويًا</string>
+    <string name="search_players_hint">ابحث بالاسم أو @المستخدم أو الرقم</string>
+    <string name="activate_all">إعادة تفعيل الجميع</string>
+    <string name="clear_players">إفراغ القائمة</string>
+    <string name="export_csv">CSV</string>
+    <string name="export_json">JSON</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_ready">جاهز</string>
+    <string name="filter_done">لعب دوره</string>
+    <string name="filter_excluded">مستبعد</string>
+    <string name="filter_pinned">مثبّت</string>
+    <string name="show_more">عرض المزيد</string>
+
+    <!-- LIVE -->
+    <string name="live_title">الاتصال بالبث</string>
+    <string name="connect_live">Connect LIVE</string>
+    <string name="disconnect_live">Disconnect</string>
+    <string name="simulate_mode">وضع المحاكاة (تجربة بدون بث حقيقي)</string>
+    <string name="reg_settings_title">إعدادات التسجيل</string>
+    <string name="reg_open">فتح التسجيل</string>
+    <string name="reg_close">إغلاق التسجيل</string>
+    <string name="reg_new_session">جلسة جديدة</string>
+    <string name="live_comments_title">التعليقات المباشرة</string>
+    <string name="live_logs_title">سجل الاتصال</string>
+    <string name="live_test_comment">تعليق تجريبي</string>
+
+    <!-- Question Bank & Penalties -->
+    <string name="tab_questions">بنك الأسئلة</string>
+    <string name="tab_penalties">العقوبات</string>
+    <string name="tab_categories">التصنيفات</string>
+    <string name="new_question">سؤال جديد</string>
+    <string name="restore_original_bank">استعادة المكتبة الأصلية</string>
+    <string name="restore_default_penalties">استعادة العقوبات الافتراضية</string>
+
+    <!-- Mini-Games -->
+    <string name="games_title">الألعاب والتحديات</string>
+    <string name="games_3d_note">متوفرة في شاشة البث</string>
+    <string name="show_in_broadcast">اعرض في البث</string>
+    <string name="hide_from_broadcast">إخفاء من البث</string>
+    <string name="new_game">لعبة جديدة</string>
+    <string name="games_3d_section">الألعاب ثلاثية الأبعاد (شاشة البث)</string>
+    <string name="games_interactive_section">الألعاب التفاعلية</string>
+
+    <!-- Leaderboard & Music -->
+    <string name="leaderboard_title">المتصدرون</string>
+    <string name="music_title">طلبات الأغاني</string>
+    <string name="reset_leaderboard">تصفير اللوحة</string>
+
+    <!-- Settings / VIP / Branding -->
+    <string name="settings_title">الإعدادات والإدارة</string>
+    <string name="vip_manage_title">إدارة أعضاء VIP</string>
+    <string name="wheel_settings_title">إعدادات الروليت</string>
+    <string name="branding_settings_title">الشعار والعجلة</string>
+    <string name="sound_settings_title">الأصوات والاهتزاز</string>
+    <string name="backup_section_title">النسخ الاحتياطي</string>
+    <string name="export_backup">تصدير نسخة احتياطية</string>
+    <string name="import_backup">استيراد نسخة احتياطية</string>
+
+    <!-- Common -->
+    <string name="confirm">تأكيد</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="add">إضافة</string>
+    <string name="close">إغلاق</string>
+</resources>

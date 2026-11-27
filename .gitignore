@@ -1,0 +1,11 @@
+node_modules/
+.next/
+data/
+.env.local
+.env*.local
+*.tsbuildinfo
+next-env.d.ts
+.claude/
+*.zip
+*.mp4
+!public/tutorial.mp4

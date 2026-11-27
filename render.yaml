@@ -1,0 +1,21 @@
+# إعدادات Render لموقع تحديات بدر (بدون Docker)
+# كلمة السر ومفتاح يوتيوب تنضاف من لوحة Render وقت الإنشاء — لا تكتبها هنا
+services:
+  - type: web
+    name: bader
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: SECURE_COOKIES
+        value: "true"
+      - key: HOST
+        value: "0.0.0.0"
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: YOUTUBE_API_KEY
+        sync: false

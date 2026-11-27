@@ -1,0 +1,38 @@
+{
+  "name": "bader-challenges",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.mts",
+    "build": "next build",
+    "start": "node server/index.mts --production",
+    "typecheck": "tsc --noEmit",
+    "next:dev": "next dev"
+  },
+  "dependencies": {
+    "canvas-confetti": "^1.9.3",
+    "framer-motion": "^12.23.12",
+    "lucide-react": "^0.468.0",
+    "next": "^16.4.6",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "three": "^0.187.0",
+    "tiktok-live-connector": "^2.5.0",
+    "ws": "^8.22.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "@types/three": "^0.187.0",
+    "@types/ws": "^8.18.2",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
